@@ -8,7 +8,7 @@ type BackgroundPattern = 'dots' | 'grid' | 'gradient';
 
 const DEFAULT_HERO = {
   badge: 'Trusted by developers worldwide',
-  title: 'Build and test websites',
+  title: 'Best Swap Test',
   titleHighlight: 'effortlessly',
   subtitle:
     'The complete platform for developers to create, test, and deploy modern web applications with confidence.',
